@@ -1,0 +1,12 @@
+{
+  "name": "ridge-pack",
+  "version": "1.1.0",
+  "description": "Roof take-offs, weather windows, building regs and storm triage for UK roofers' AI assistants",
+  "mcpServers": {
+    "ridge-pack": {
+      "httpUrl": "https://ridge-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
