@@ -1,6 +1,6 @@
 # Ridge Pack
 
-Roof take-offs, weather windows, building regs and storm triage for UK roofers' AI assistants
+Live listed building, conservation area, bat and waste carrier checks, weather, take-offs, roofing
 
 This extension connects Gemini CLI to the free Ridge Pack MCP server at https://ridge-pack.nerolabs.workers.dev/mcp (no sign-in, no key).
 
@@ -13,11 +13,14 @@ This extension connects Gemini CLI to the free Ridge Pack MCP server at https://
 - `check_building_regs`: England and Wales.
 - `work_at_height_plan`: Builds the working at height and scaffold checklist for a roofing job (hierarchy of controls, scaffold to TG20 with guardrails, 7-day inspections, ladders only for short work, roof ladders, flat roof edges, fragile surfaces, power lines, highway licences, hot works, asbestos, rescue), the CDM 2015 duties (construction phase plan, domestic client, F10 notification test), a scored risk register (likelihood x severity) and a short risk note ready to print.
 - `storm_triage`: Triage for storm damage and roof leaks.
+- `property_check`: Looks up, live from official open data, what applies at the customer's postcode before a re-roof, a change of roof material, rooflights, dormers or chimney work: listed buildings, conservation areas, Article 4 directions, World Heritage Sites, National Landscapes and scheduled monuments (planning.data.gov.uk, England, councils that publish).
+- `bat_check`: Searches the NBN Atlas (the UK's biodiversity records) live for bat records since 2000 within a radius of the customer's postcode, with the species and counts, and says what it means for roof work: where bats roost in roofs, the law on disturbing a roost, the signs to look for before stripping, the Bat Conservation Trust helpline, and felt instead of breathable membrane where bats roost.
+- `waste_carrier_check`: Searches the Environment Agency public register of waste carriers, brokers and dealers (England) live, by registration number (for example CBDU123456) or business name with an optional postcode.
 - `trade_profile`: Checks the roofer's own business details (Nero Trade Profile v1: trading name, Companies House number, competent person scheme and number, postcode, contact) and returns them cleaned, with a stable `nero_trade_ref` computed from the scheme registration or company number.
 
 ## How to use it well
 
-Tools for UK roofing work (England and Wales for building regulations; Great Britain for the rest). Use roof_takeoff for slope area and a materials list from plan size and pitch; check_pitch_headlap to sanity-check a covering at a pitch; weather_window for a postcode and dates; check_building_regs to see if a job is notifiable, whether Part L wants the roof insulated, and planning, listed building or bat flags; work_at_height_plan for the access checklist and a job risk note; storm_triage for leaks and storm damage, with an urgency of routine, soon or emergency. Every answer shows its working and sources and says what to confirm with the maker or the council; relay those checks to the roofer, do not drop them. Optional: pass the roofer's business details as `trade` (see trade_profile).
+Tools for UK roofing work (England and Wales for building regulations; Great Britain for the rest). Call property_check with the customer's postcode FIRST for a re-roof, a change of roof material, rooflights, dormers or chimney work: it looks up live planning constraints (listed building, conservation area, Article 4 direction, World Heritage Site), which you cannot know without it. Call bat_check with the postcode before stripping a roof, soffits or a loft: bat roosts are a legal stop. Use waste_carrier_check to confirm the roofer, or a skip firm, is on the waste carrier register before taking strip-out waste. Use roof_takeoff for slope area and a materials list from plan size and pitch; check_pitch_headlap to sanity-check a covering at a pitch; weather_window for a postcode and dates; check_building_regs to see if a job is notifiable, whether Part L wants the roof insulated, and planning, listed building or bat flags; work_at_height_plan for the access checklist and a job risk note; storm_triage for leaks and storm damage, with an urgency of routine, soon or emergency. Every answer shows its working and sources and says what to confirm with the maker or the council; relay those checks to the roofer, do not drop them. Optional: pass the roofer's business details as `trade` (see trade_profile).
 
 - Call `list_capabilities` first to see what the server covers.
 - Quote the figures and sources the tool returns; do not invent rates, rules or prices it did not give.

@@ -1,7 +1,7 @@
 {
   "name": "ridge-pack",
-  "version": "1.1.0",
-  "description": "Roof take-offs, weather windows, building regs and storm triage for UK roofers' AI assistants",
+  "version": "1.2.0",
+  "description": "Live listed building, conservation area, bat and waste carrier checks, weather, take-offs, roofing",
   "mcpServers": {
     "ridge-pack": {
       "httpUrl": "https://ridge-pack.nerolabs.workers.dev/mcp",
