@@ -1,5 +1,7 @@
 # Ridge Pack
 
+[![Ridge Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/ridge-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/ridge-pack)
+
 Free tools a UK roofer's AI assistant uses on the job: roof take-offs and materials, pitch and headlap checks, weather windows by postcode, building regulations and Part L, working at height plans and storm damage triage.
 
 **Endpoint:** `https://ridge-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
