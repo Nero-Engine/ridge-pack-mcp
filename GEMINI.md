@@ -1,6 +1,6 @@
 # Ridge Pack
 
-Live listed building, conservation area, bat and waste carrier checks, weather, take-offs, roofing
+Live planning, bat and waste carrier checks, take-offs, weather, compliance calendar for roofers
 
 This extension connects Gemini CLI to the free Ridge Pack MCP server at https://ridge-pack.nerolabs.workers.dev/mcp (no sign-in, no key).
 

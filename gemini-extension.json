@@ -1,7 +1,7 @@
 {
   "name": "ridge-pack",
   "version": "1.3.0",
-  "description": "Live listed building, conservation area, bat and waste carrier checks, weather, take-offs, roofing",
+  "description": "Live planning, bat and waste carrier checks, take-offs, weather, compliance calendar for roofers",
   "mcpServers": {
     "ridge-pack": {
       "httpUrl": "https://ridge-pack.nerolabs.workers.dev/mcp",
